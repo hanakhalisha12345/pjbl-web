@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solo: Destinasi Favorit ❤️</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Explor Solo 🤩</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="jelajahi.html">Destinasi</a></li>
+                <li><a href="favorit.html">Favorit</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+                <li><a href="login.html" id="loginNav">Login </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content-2">
+        <h2 class="section-header">❤️ Destinasi Favoritku di Solo 🤩</h2>
+        <p class="section-description">Ini adalah tempat-tempat yang sudah kamu "love" setelah login! Cek lagi yuk!</p>
+
+        <div class="destination-grid">
+            
+            <div class="card">
+                <div class="card-image" id="sejarah-img"></div>
+                <div class="card-info">
+                    <h4>Destinasi Rasa Madu</h4>
+                    <p>Keraton Surakarta Hadiningrat. Pusing? Butuh Healing!</p>
+                    <span class="location-detail">📍 Jl. Keraton Surakarta</span>
+                    
+                    <span class="like-button liked" onclick="goToDetail('Destinasi Rasa Madu')">❤️</span> 
+                    
+                    <p class="detail-link" onclick="goToDetail('Destinasi Rasa Madu')">
+                        Lihat Detail (Biar Adem) >>
+                    </p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-image" id="pasar-img"></div>
+                <div class="card-info">
+                    <h4>Pasar Klewer</h4>
+                    <p>Pusat kain dan barang murah meriah. Tawar Sampai Dapat!</p>
+                    <span class="location-detail">📍 Jl. Dr. Rajiman No. 129, Kauman</span>
+                    
+                    <span class="like-button liked" onclick="goToDetail('Pasar Klewer')">❤️</span>
+                    
+                    <p class="detail-link" onclick="goToDetail('Pasar Klewer')">
+                        Lihat Detail (Tawar Sampai Dapat!) >>
+                    </p>
+                </div>
+            </div>
+            
+            </div>
+        
+    </main>
+
+    <footer class="footer-contact">
+        <div class="copyright">
+            <p>👋 2025 Explore Solo | Dibangun dengan Cinta dan Semangat Ngemil! 🍩</p>
+        </div>
+    </footer>
+
+    <script>
+        // Fungsi ini harus sama persis dengan yang ada di jelajahi.html
+        function goToDetail(destinasi) {
+            let info = "";
+            if (destinasi === 'Destinasi Rasa Madu') {
+                info = "🏞️ Keraton Surakarta: Hadiningrat atau Keraton Surakarta adalah Istana Kerajaan Kasunanan Surakarta Hadiningrat...";
+            } else if (destinasi === 'Pasar Klewer') {
+                info = "🛍️ Pasar Klewer: Pusatnya kain dan barang murah meriah. Siapkan skill menawar terbaikmu...";
+            } else {
+                info = `Detail untuk ${destinasi} akan segera hadir!`;
+            }
+            alert(`DETAIL KHUSUS: ${destinasi}\n\n${info}`);
+        }
+
+        // FUNGSI UNTUK UPDATE NAVBAR
+        function updateNavbar() {
+            const loggedInUser = sessionStorage.getItem('loggedInUser');
+            const loginLink = document.getElementById('loginNav');
+
+            if (loggedInUser && loginLink) {
+                loginLink.textContent = `Halo, ${loggedInUser}! 👋`;
+                loginLink.href = '#logout'; 
+                
+                loginLink.addEventListener('click', (event) => {
+                    if (loginLink.href.includes('#logout')) {
+                        event.preventDefault(); 
+                        sessionStorage.removeItem('loggedInUser');
+                        sessionStorage.removeItem('isLoggedIn');
+                        alert('Anda telah logout. Sampai jumpa lagi! 😊');
+                        window.location.reload(); 
+                    }
+                });
+            }
+        }
+        document.addEventListener('DOMContentLoaded', updateNavbar);
+    </script>
+</body>
+</html>

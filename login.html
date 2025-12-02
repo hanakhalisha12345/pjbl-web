@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solo: Login Serius 🔒</title>
+    <link rel="stylesheet" href="style.css"> 
+    </head>
+<body>
+    <header class="navbar">
+        <div class="logo">Explor Solo 🤩</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="jelajahi.html">Destinasi</a></li>
+                <li><a href="#kuliner">Kuliner</a></li>
+                <li><a href="#favorit">Favorit</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+                <li><a href="login.html">Login </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="login-container">
+        <div class="login-box">
+            <h2>Masuk Dulu, Biar Bisa Nge-Love! ❤️</h2>
+            <p>Masukkan data Anda dengan serius, bukan main-main!</p>
+            
+            <form id="loginForm">
+                <div class="input-group">
+                    <label for="username">Username/Email:</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+
+                <button type="submit" class="login-btn">LOGIN (Gas Pol!) </button>
+            </form>
+
+            <p class="register-link">Belum punya akun? <a href="#">Daftar Lucu di Sini!</a></p>
+            
+            <p id="message" class="hidden"></p>
+        </div>
+    </main>
+    
+    <footer class="footer-contact">
+        <div class="copyright">
+            <p>👋 2025 Explore Solo | Dibangun dengan Cinta dan Semangat Ngemil! 🍩</p>
+        </div>
+    </footer>
+
+    <script>
+        // --- LOGIKA SIMULASI LOGIN DENGAN JAVASCRIPT ---
+
+        document.getElementById('loginForm').addEventListener('submit', function(event) {
+            event.preventDefault(); // Mencegah form submit default
+            
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+            const message = document.getElementById('message');
+
+            message.classList.remove('success', 'error', 'hidden');
+
+            const CORRECT_USERNAME = 'solo';
+            const CORRECT_PASSWORD = 'solo123';
+
+            // SIMULASI CEK KREDENSIAL
+            if (username === CORRECT_USERNAME && password === CORRECT_PASSWORD) {
+                
+                // --- LOGIKA BARU: Simpan Nama Pengguna ---
+                sessionStorage.setItem('loggedInUser', username); // Simpan username yang berhasil
+                sessionStorage.setItem('isLoggedIn', 'true');      // Set status login
+                // --- END LOGIKA BARU ---
+
+                message.textContent = `🥳 Berhasil Login! Selamat datang, ${username}! Mengarahkan...`;
+                message.classList.add('success');
+                
+                setTimeout(() => {
+                    window.location.href = 'index.html'; 
+                }, 1500);
+                
+            } else {
+                
+                message.textContent = "😥 Login Gagal! Username atau Password salah. Coba lagi ya!";
+                message.classList.add('error');
+            }
+        });
+    </script>

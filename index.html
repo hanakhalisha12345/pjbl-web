@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solo: Kota Budaya & Ngemil Seru! 🍩</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Explor Solo 🤩</div>
+        <nav>
+            <ul>
+                <li><a href="profil.html">Profil</a></li>
+                <li><a href="jelajahi.html">Destinasi</a></li>
+                <li><a href="favorit.html">Favorit</a></li>
+                <li><a href="kontak.html">Kontak </a></li>
+                <li><a href="login.html" id="loginNav">Login </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="hero-section">
+        <div class="hero-content">
+            <h1>Selamat Datang di Kota Solo, Siap Bikin Kamu Betah!</h1>
+            <p>Jelajahi keindahan sejarah dan kekayaan budaya dari kota yang tak pernah tidur ini. Awas, bisa ketagihan! 😉</p>
+            <div class="hero-buttons">
+               <a href="jelajahi.html" id="jelajahi-btn" class="main-btn">JELAJAHI SEKARANG (GAS!)</a>
+            </div>
+        </div>
+    </main>
+    
+    <footer class="footer-contact">
+        <div class="copyright">
+            <p>👋 2025 Explore Solo | Dibangun dengan Cinta dan Semangat Ngemil! 🍩</p>
+        </div>
+    </footer>
+
+    <script>
+        function updateNavbar() {
+            const loggedInUser = sessionStorage.getItem('loggedInUser');
+            const loginLink = document.getElementById('loginNav');
+
+            if (loggedInUser && loginLink) {
+                loginLink.textContent = `Halo, ${loggedInUser}! 👋`;
+                loginLink.href = '#logout'; 
+                
+                loginLink.addEventListener('click', (event) => {
+                    if (loginLink.href.includes('#logout')) {
+                        event.preventDefault(); 
+                        sessionStorage.removeItem('loggedInUser');
+                        sessionStorage.removeItem('isLoggedIn');
+                        alert('Anda telah logout. Sampai jumpa lagi! 😊');
+                        window.location.reload(); 
+                    }
+                });
+            }
+        }
+        document.addEventListener('DOMContentLoaded', updateNavbar);
+    </script>
+</body>
+</html>

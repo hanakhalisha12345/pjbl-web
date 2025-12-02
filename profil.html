@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Kota Solo - Surga Budaya & Jajanan</title>
+    <link rel="stylesheet" href="style.css"> 
+<body>
+    <header class="navbar">
+        <div class="logo">Explor Solo 🤩</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="jelajahi.html">Destinasi</a></li>
+                <li><a href="favorit.html">Favorit</a></li>
+                <li><a href="profil.html">Profil Solo</a></li> <li><a href="kontak.html">Kontak</a></li>
+                <li><a href="login.html" id="loginNav">Login Serius</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content-2">
+        <div class="profile-container">
+            <h1 class="solo-header"> Surakarta: The Spirit of Java </h1>
+
+            <div class="info-card">
+                <h3>Tentang Kota Solo 🏰</h3>
+                <p>Solo, atau yang kini dikenal sebagai Surakarta, adalah kota yang memegang teguh tradisi Jawa. Kota ini merupakan pusat Kebudayaan Jawa yang kaya, memiliki dua keraton bersejarah (Keraton Kasunanan dan Pura Mangkunegaran), dan terkenal sebagai salah satu kota paling nyaman dan ramah di Indonesia.</p>
+                <p>Dari segi arsitektur, kuliner, hingga seninya, Solo menawarkan pengalaman otentik yang hangat. Inilah tempatnya batik, keris, dan Wayang Orang berasal!</p>
+            </div>
+
+            <div class="grid-info">
+                <div class="info-card">
+                    <h3>🍽️ Kuliner Legendaris</h3>
+                    <p>Solo adalah surga bagi pecinta makanan. Jangan lewatkan:</p>
+                    <ul>
+                        <li>**Nasi Liwet:** Nasi gurih dimasak santan, disajikan dengan suwiran ayam, sayur labu siam, dan areh (santan kental).</li>
+                        <li>**Serabi Notosuman:** Serabi manis yang lembut dan terkenal.</li>
+                        <li>**Tengkleng/Gule:** Olahan daging kambing yang kaya rempah.</li>
+                        <li>**Selat Solo:** Steak Jawa yang unik dengan kuah encer manis.</li>
+                    </ul>
+                </div>
+
+                <div class="info-card">
+                    <h3>🛍️ Pusat Belanja & Kerajinan</h3>
+                    <p>Solo terkenal dengan kerajinan batiknya yang indah dan harganya yang terjangkau.</p>
+                    <ul>
+                        <li>**Pasar Klewer:** Pasar tekstil terbesar untuk mencari batik murah.</li>
+                        <li>**Kampung Batik Laweyan:** Sentra pengrajin batik tulis dan cap.</li>
+                        <li>**Triwindu:** Pasar barang antik dan unik.</li>
+                        <li>**Jalan Slamet Riyadi:** Pusat perbelanjaan modern dan tradisional.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="quote-box">
+                "Solo itu seperti serabi hangat. Manis, lembut, dan selalu membuat rindu ingin kembali."
+            </div>
+
+        </div>
+    </main>
+    
+    <footer class="footer-contact">
+        <div class="copyright">
+            <p>👋 2025 Explore Solo | Dibangun dengan Cinta dan Semangat Ngemil! 🍩</p>
+        </div>
+    </footer>
+
+    <script>
+        // --- FUNGSI UPDATE NAVBAR (Untuk mempertahankan fungsi login/logout) ---
+        function updateNavbar() {
+            const loggedInUser = sessionStorage.getItem('loggedInUser');
+            const loginLink = document.getElementById('loginNav');
+
+            if (loggedInUser && loginLink) {
+                loginLink.textContent = `Halo, ${loggedInUser}! 👋`;
+                loginLink.href = '#logout'; 
+                
+                loginLink.addEventListener('click', (event) => {
+                    if (loginLink.href.includes('#logout')) {
+                        event.preventDefault(); 
+                        sessionStorage.removeItem('loggedInUser');
+                        sessionStorage.removeItem('isLoggedIn');
+                        alert('Anda telah logout. Sampai jumpa lagi! 😊');
+                        window.location.reload(); 
+                    }
+                });
+            }
+        }
+        document.addEventListener('DOMContentLoaded', updateNavbar);
+    </script>
+</body>
+</html>

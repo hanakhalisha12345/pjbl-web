@@ -1,0 +1,954 @@
+/* --- 1. VARIABEL WARNA & GLOBAL STYLING (KEMBALI KE NAVY & PINK LEMBUT) --- */
+:root {
+    --primary-color: #3B5A79; /* Biru gelap/Navy (Kuat & Profesional) */
+    --secondary-color: #E99DAB; /* Pink lembut/Beige (Aksen Hangat & Lembut) */
+    --background-color: #F8F9FA; /* Off-white yang cerah (Latar) */
+    --text-color: #333;
+    --light-text: #FFFFFF;
+    --navbar-bg: #FFFFFF;
+    --footer-bg: #3B5A79;
+}
+
+body {
+    /* Mengurangi font secara keseluruhan */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+a {
+    text-decoration: none;
+}
+
+/* --- 2. NAVBAR (Lebih ringkas) --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 70px; /* Padding dikurangi sedikit */
+    background-color: var(--navbar-bg);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1); /* Bayangan lebih halus */
+}
+
+.logo {
+    font-size: 1.3em; /* Ukuran logo dikurangi */
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.navbar nav ul {
+    display: flex;
+}
+
+.navbar ul li a {
+    color: var(--text-color);
+    margin-left: 20px; /* Jarak antar menu dikurangi */
+    font-weight: 500;
+}
+
+.navbar ul li a:hover {
+    color: var(--secondary-color);
+}
+
+/* --- 3. HERO SECTION (Desktop - 1) --- */
+.hero-section {
+    background-image: url('keraton-solo-bg.jpg'); 
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    padding: 90px 70px; /* Padding dikurangi sedikit */
+    min-height: 450px; /* Tinggi minimum dikurangi */
+    display: flex;
+    align-items: center;
+    color: var(--light-text);
+}
+
+/* Overlay gelap */
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.45); /* Overlay sedikit lebih terang */
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 550px; /* Lebar teks dikurangi */
+}
+
+.hero-content h1 {
+    font-size: 3em; /* Ukuran judul dikurangi */
+    font-weight: 700;
+    margin-bottom: 15px; /* Margin dikurangi */
+    line-height: 1.2;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+.hero-content p {
+    font-size: 1.1em; /* Ukuran paragraf dikurangi */
+    margin-bottom: 30px; /* Margin dikurangi */
+    font-weight: 300;
+}
+
+/* Tombol di Hero Section */
+.hero-buttons button {
+    padding: 10px 20px; /* Ukuran tombol dikurangi */
+    margin-right: 10px; /* Jarak tombol dikurangi */
+    border: none;
+    cursor: pointer;
+    border-radius: 40px; /* Pembulatan dikurangi */
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+#jelajahi-btn {
+    background-color: var(--secondary-color); /* Pink Lembut */
+    color: var(--text-color); /* Ubah warna teks tombol agar tidak bentrok dengan latar belakang pink */
+    border: 2px solid var(--secondary-color);
+}
+#jelajahi-btn:hover {
+    background-color: transparent;
+    border-color: var(--light-text);
+    color: var(--light-text);
+}
+
+.secondary-btn {
+    background-color: transparent;
+    border: 2px solid var(--light-text) !important;
+    color: var(--light-text);
+}
+.secondary-btn:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color) !important;
+    color: var(--text-color); /* Ubah warna teks tombol agar tidak bentrok dengan latar belakang pink */
+}
+
+/* --- 4. FOOTER --- */
+.footer-contact {
+    background-color: var(--footer-bg);
+    color: white;
+    text-align: center;
+    padding: 12px 0; /* Padding dikurangi */
+    font-size: 0.9em; /* Ukuran font dikurangi */
+}
+
+/* --- TAMBAHAN UNTUK JELAJAHI.HTML (Desktop - 2) jika digabung --- */
+.main-content-2 {
+    padding: 40px 70px; 
+}
+.section-header {
+    font-size: 2em; /* Ukuran dikurangi */
+}
+/* ... elemen lain seperti search bar dan card juga akan lebih ringkas 
+   karena menggunakan padding dan margin yang lebih kecil pada Hero Section */
+   /* --- 1. VARIABEL WARNA & GLOBAL STYLING (CERIA) --- */
+:root {
+    --primary-color: #FF69B4; /* Deep Pink/Fuchsia (Warna lucu) */
+    --secondary-color: #FFA07A; /* Light Salmon (Aksen hangat) */
+    --background-color: #FFF0F5; /* Lavender Blush (Background sangat soft pink) */
+    --text-color: #333;
+    --light-text: #FFFFFF;
+    --card-bg: #FFFFFF;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+/* --- 2. NAVBAR (CERIA) --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 80px; 
+    background-color: var(--secondary-color); /* Warna Light Salmon */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    font-size: 1.4em;
+    font-weight: 900;
+    color: var(--light-text);
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: var(--light-text);
+    margin-left: 25px;
+    padding: 5px;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+    transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    color: var(--primary-color);
+}
+
+/* --- 3. HERO SECTION (index.html) --- 
+   (Biarkan ini dengan style yang sudah kita perbaiki sebelumnya, 
+   tapi pastikan warna tombol sesuai dengan skema baru!) */
+
+/* --- 4. CSS KHUSUS DESKTOP - 2 (jelajahi.html) --- */
+.main-content-2 {
+    padding: 50px 80px;
+    background-color: var(--background-color);
+}
+
+/* Judul Ceria */
+.section-header {
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.5em; 
+    font-weight: 900;
+    text-shadow: 2px 2px 0px rgba(255, 255, 255, 0.7); 
+}
+
+/* Search Bar Styling yang lebih membulat */
+.search-bar {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 60px;
+}
+
+.search-bar input[type="text"] {
+    padding: 15px 25px; 
+    width: 450px;
+    border: 3px solid var(--secondary-color); 
+    border-radius: 30px 0 0 30px; 
+    font-size: 1.1em;
+    outline: none;
+    transition: all 0.3s;
+}
+
+.search-bar input[type="text"]:focus {
+    border-color: var(--primary-color);
+}
+
+.search-bar button {
+    padding: 15px 30px;
+    background-color: var(--primary-color);
+    color: white;
+    border: 3px solid var(--primary-color);
+    border-left: none;
+    border-radius: 0 30px 30px 0;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: background-color 0.3s;
+}
+
+.search-bar button:hover {
+    background-color: #FF8FC7; 
+    border-color: #FF8FC7;
+}
+
+/* Kategori Destinasi Styling Kartu yang Lebih Lunak */
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.card {
+    background-color: var(--card-bg);
+    border-radius: 15px; 
+    overflow: hidden;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1); 
+    display: flex;
+    align-items: center;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 12px 20px rgba(255, 105, 180, 0.3); 
+}
+
+.card-image {
+    width: 140px; 
+    height: 140px;
+    background-color: #FEEEEE; 
+    background-size: cover;
+    background-position: center;
+    border-right: 4px solid var(--secondary-color); 
+}
+
+/* Background Placeholder Images (Tambahkan URL gambar Anda di sini) */
+#kuliner-img { background-image: url(''); }
+#sejarah-img { background-image: url(''); }
+#batik-img { background-image: url(''); }
+#pasar-img { background-image: url(''); }
+
+
+.card-info {
+    padding: 20px;
+    flex-grow: 1;
+}
+
+.card-info h4 {
+    margin: 0 0 5px 0;
+    color: var(--primary-color);
+    font-size: 1.2em;
+}
+
+.card-info p {
+    margin: 0;
+    font-size: 0.9em;
+}
+
+.detail-link {
+    margin-top: 10px;
+    font-weight: bold;
+    color: var(--secondary-color); 
+    cursor: pointer;
+    text-decoration: underline dotted;
+}
+
+/* --- 5. FOOTER --- */
+.footer-contact {
+    background-color: var(--primary-color);
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+}
+/* --- CSS Khusus untuk Kartu Destinasi di jelajahi.html (Desktop - 2) --- */
+
+.card-image {
+    width: 140px; 
+    height: 140px;
+    background-color: #FEEEEE; /* Placeholder warna dasar */
+    background-size: cover; /* Pastikan gambar mengisi kotak */
+    background-position: center; /* Posisikan gambar di tengah */
+    border-right: 4px solid var(--secondary-color); /* Garis aksen pemisah */
+}
+
+/* 1. Gambar untuk Kartu Kuliner */
+#kuliner-img { 
+    /* Ganti 'kuliner-solo.jpg' dengan nama file gambar kuliner Anda */
+    background-image: url('serabi.jpeg'); 
+}
+
+/* 2. Gambar untuk Kartu Destinasi (Healing) */
+#sejarah-img { 
+    /* Ganti 'gunung-solo.jpg' dengan nama file gambar destinasi alam Anda */
+    background-image: url('keraton.png'); 
+}
+
+/* 3. Gambar untuk Kartu Batik */
+#batik-img { 
+    /* Ganti 'kampung-batik.jpg' dengan nama file gambar batik Anda */
+    background-image: url('kampung\ batik.jpeg'); 
+}
+
+/* 4. Gambar untuk Kartu Pasar */
+#pasar-img { 
+    /* Ganti 'pasar-klewer.jpg' dengan nama file gambar pasar Anda */
+    background-image: url('pasar\ klewer.jpeg'); 
+}
+/* --- 1. VARIABEL WARNA & GLOBAL STYLING --- */
+:root {
+    --primary-color: #3B5A79; 
+    --secondary-color: #E99DAB; 
+    --background-color: #F8F9FA; 
+    --text-color: #333;
+    --light-text: #FFFFFF;
+    --navbar-bg: #E99DAB; 
+    --footer-bg: #3B5A79;
+}
+
+/* --- 2. NAVBAR --- */
+.navbar {
+    /* ... (CSS Navbar yang sama) ... */
+    padding: 15px 70px; /* Padding tetap, tidak terlalu besar */
+    background-color: var(--navbar-bg); 
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1); 
+}
+
+/* --- 3. HERO SECTION (Ukuran Dikecilkan) --- */
+.hero-section {
+    background-image: url('keraton-solo-bg.jpg'); 
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    padding: 80px 70px; /* Padding dikurangi dari 100px */
+    min-height: 400px; /* Tinggi minimum dikurangi dari 500px */
+    display: flex;
+    align-items: center;
+    color: var(--light-text);
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.55); /* Overlay sedikit disesuaikan */
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px; /* Lebar konten dikurangi */
+}
+
+.hero-content h1 {
+    font-size: 3.2em; /* Ukuran Judul Dikurangi (dari 3.8em) */
+    font-weight: 800;
+    margin-bottom: 15px; /* Margin dikurangi */
+    line-height: 1.15;
+    text-shadow: 2px 2px 3px rgba(0, 0, 0, 0.7); 
+}
+
+.hero-content p {
+    font-size: 1.1em; /* Ukuran Paragraf Dikurangi (dari 1.2em) */
+    margin-bottom: 30px; /* Margin dikurangi */
+    font-weight: 400;
+}
+
+/* Tombol (Ukuran Dikurangi Sedikit) */
+.hero-buttons button {
+    padding: 12px 25px; /* Padding tombol dikurangi */
+    border: none;
+    cursor: pointer;
+    border-radius: 50px; 
+    text-transform: uppercase;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.3);
+}
+
+#jelajahi-btn {
+    background-color: var(--secondary-color);
+    color: var(--primary-color); 
+    border: 3px solid var(--secondary-color);
+}
+#jelajahi-btn:hover {
+    background-color: #d88998; 
+    border-color: #d88998;
+    color: var(--light-text);
+    transform: translateY(-1px); /* Efek lompatan dikurangi */
+}
+
+/* --- 4. CSS KHUSUS JELAJAHI.HTML (Desktop - 2) --- */
+/* Pastikan CSS untuk main-content-2 menggunakan padding yang wajar (misalnya 50px 70px) */
+.main-content-2 {
+    padding: 50px 70px; 
+}
+.section-header {
+    font-size: 2.2em;
+    /* ... styling lain ... */
+}
+/* ... */
+/* --- Tambahan CSS untuk Tombol Like (Hati) --- */
+
+.card-info {
+    /* HARUS ADA AGAR like-button bisa diatur posisinya secara absolut */
+    position: relative; 
+    padding: 20px;
+    flex-grow: 1;
+}
+
+.like-button {
+    position: absolute; /* Posisikan relatif terhadap .card-info */
+    bottom: 15px; /* Jarak dari bawah */
+    right: 15px; /* Jarak dari kanan */
+    font-size: 1.8em; /* Ukuran emoji hati */
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    user-select: none; /* Mencegah teks terpilih saat diklik */
+    /* Hati default: Putih/Outline */
+    color: #cccccc; 
+}
+
+.like-button.liked {
+    /* Hati ketika sudah disukai/di-like */
+    color: #FF4081; /* Warna pink cerah yang cute */
+    text-shadow: 0 0 5px rgba(255, 64, 129, 0.5);
+}
+
+.like-button:hover {
+    transform: scale(1.15);
+}
+/* --- Styling Khusus Halaman Login (login.html) --- */
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh; /* Pastikan tinggi cukup agar berada di tengah */
+    padding: 40px 20px;
+    background-color: var(--background-color);
+}
+
+.login-box {
+    background-color: var(--card-bg); /* Latar belakang putih */
+    padding: 40px;
+    border-radius: 20px; /* Sudut membulat (Cute) */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+    border: 3px solid var(--secondary-color); /* Border Pink Lembut */
+}
+
+.login-box h2 {
+    color: var(--primary-color); /* Navy */
+    margin-bottom: 5px;
+    font-size: 1.8em;
+}
+
+.login-box p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--primary-color); /* Navy */
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ccc;
+    border-radius: 10px; /* Input yang membulat */
+    box-sizing: border-box;
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+    border-color: var(--secondary-color); /* Focus Pink Lembut */
+    outline: none;
+    box-shadow: 0 0 5px rgba(233, 157, 171, 0.5);
+}
+
+.login-btn {
+    background-color: var(--secondary-color); /* Tombol Pink Lembut */
+    color: var(--primary-color); /* Teks Navy */
+    padding: 12px 20px;
+    border: none;
+    border-radius: 50px; /* Bentuk pill/kapsul */
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+    width: 100%;
+    transition: background-color 0.3s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    margin-top: 10px;
+}
+
+.login-btn:hover {
+    background-color: #d88998; /* Pink lebih gelap saat hover */
+    color: white;
+}
+
+.register-link {
+    margin-top: 25px;
+    font-size: 0.9em;
+}
+
+.register-link a {
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-weight: bold;
+}
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+/* Styling Pesan Status */
+#message {
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    display: none; /* Default disembunyikan */
+}
+#message.success {
+    background-color: #e6ffe6;
+    color: #4CAF50;
+    border: 1px solid #4CAF50;
+    display: block;
+}
+#message.error {
+    background-color: #ffe6e6;
+    color: #f44336;
+    border: 1px solid #f44336;
+    display: block;
+}
+/* Styling tambahan untuk detail lokasi */
+.location-detail {
+    display: block;
+    font-size: 0.85em;
+    color: #888;
+    margin-bottom: 5px;
+    margin-top: -10px; /* Tarik sedikit ke atas agar lebih dekat dengan deskripsi */
+}
+
+/* Pastikan styling untuk .like-button dan .liked sudah ada di style.css dari jawaban sebelumnya */
+/* --- Styling Khusus Halaman Kontak (kontak.html) --- */
+
+.contact-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh; 
+    padding: 40px 20px;
+    background-color: var(--background-color);
+}
+
+.contact-box {
+    background-color: var(--card-bg); /* Latar belakang putih/creamy */
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    max-width: 700px;
+    width: 100%;
+    text-align: center;
+    border: 3px solid var(--secondary-color); /* Border Pink Lembut */
+}
+
+.contact-box h2 {
+    color: var(--primary-color); /* Navy */
+    margin-bottom: 5px;
+}
+
+.section-description {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Dua kolom sejajar */
+    gap: 30px;
+    text-align: left;
+}
+
+.contact-group {
+    padding: 20px;
+    border-radius: 15px;
+    background-color: #fff0f5; /* Latar belakang Pink Sangat Lembut */
+}
+
+.contact-group h3 {
+    color: var(--primary-color);
+    margin-top: 0;
+    border-bottom: 2px solid var(--secondary-color);
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.contact-item .icon {
+    font-size: 1.5em;
+    color: var(--secondary-color); /* Warna Pink */
+    margin-right: 15px;
+    width: 30px; /* Lebar tetap untuk ikon */
+    text-align: center;
+}
+
+.contact-item p {
+    margin: 0;
+    color: var(--primary-color);
+    font-weight: 500;
+}
+/* --- Variabel Warna Global (Penting untuk Konsistensi Estetika) --- */
+:root {
+    --primary-color: #2c3e50; /* Navy */
+    --secondary-color: #ff9858; /* Orange Lembut/Salmon untuk Navbar */
+    --accent-pink: #e99dab; /* Pink Lembut */
+    --text-light: #ecf0f1;
+    --background-color: #f7f9fb;
+    --card-bg: #ffffff;
+}
+
+/* --- Styling Estetik Hero Section (index.html) --- */
+
+.hero-section {
+    /* Ganti URL gambar di bawah ini dengan nama file gambar Keraton Solo Anda */
+    background: 
+        /* Overlay gelap agar teks putih terlihat jelas */
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        /* Gambar Latar Belakang */
+        url('keraton.png') no-repeat center center/cover; 
+    
+    height: 90vh; /* Tinggi yang dominan di halaman */
+    display: flex;
+    align-items: center; /* Konten di tengah vertikal */
+    justify-content: flex-start; /* Konten di kiri */
+    color: var(--text-light); /* Teks putih */
+    padding: 0 8%; 
+    box-shadow: inset 0 -10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.hero-content {
+    max-width: 600px;
+    text-align: left;
+}
+
+.hero-content h1 {
+    font-size: 3.5em; 
+    font-weight: 800; /* Tebal dan Dominan */
+    margin-bottom: 20px;
+    line-height: 1.2;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.hero-content p {
+    font-size: 1.1em;
+    margin-bottom: 40px;
+    font-weight: 300;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+/* Styling Tombol Utama (GAS!) */
+.main-btn {
+    background-color: var(--secondary-color); /* Orange Lembut */
+    color: var(--primary-color);
+    padding: 14px 30px;
+    border: none;
+    border-radius: 50px;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: none;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.main-btn:hover {
+    background-color: #e67e3a; /* Orange lebih gelap saat hover */
+    transform: translateY(-2px);
+}
+
+/* Styling Tombol Sekunder (Kuliner) */
+.secondary-btn {
+    background-color: transparent;
+    color: var(--text-light);
+    padding: 14px 30px;
+    border: 2px solid var(--text-light);
+    border-radius: 50px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.secondary-btn:hover {
+    background-color: rgba(255, 255, 255, 0.1); /* Latar belakang transparan saat hover */
+    color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+/* Pastikan Navbar menggunakan warna yang konsisten */
+.navbar {
+    background-color: var(--secondary-color); /* Warna Orange/Salmon */
+    /* ... (CSS Navbar lainnya) ... */
+}
+/* Pastikan CSS ini ada di style.css Anda */
+.destination-grid {
+    display: grid;
+    /* Ubah ini untuk mengatur jumlah kolom: auto-fit akan menyesuaikan layar */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 30px;
+    padding: 30px 0;
+}
+/* ... (CSS card, card-image, dll yang sudah ada) ... */
+
+/* Tambahkan ID untuk gambar kartu baru (Anda perlu menyiapkan gambar-gambar ini) */
+#vastenburgh-img { background-image: url('vastenburgh.png'); }
+#solozoo-img { background-image: url('solozoo.png'); }
+#monumenpers-img { background-image: url('monumenpers.png'); }
+#museumkeris-img { background-image: url('museumkeris.png'); }
+#balekembang-img { background-image: url('balekembang.png'); }
+#sriwedari-img { background-image: url('sriwedari.png'); }
+#rasamadu-img { background-image: url('rasamadu.png'); }
+/* Pastikan id-id gambar lama seperti #batik-img, #keraton-img, #pasar-img masih ada */
+/* --- Variabel Warna Global (WAJIB DIPERIKSA!) --- */
+:root {
+    /* Set Pink Lembut sebagai warna aksen utama */
+    --primary-color: #2c3e50;      /* Navy (Tetap untuk teks utama/kontras) */
+    --secondary-color: #e99dab;     /* PINK LEMBUT (Warna Aksen Baru) */
+    --accent-dark: #cc7f93;        /* Pink lebih gelap untuk hover */
+    --text-light: #ecf0f1;
+    --background-color: #f7f9fb;
+    --card-bg: #ffffff;
+}
+
+/* --- Perubahan Navbar (Jika Navbar Anda menggunakan warna sekunder) --- */
+.navbar {
+    background-color: var(--secondary-color); /* Pink Lembut */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .logo {
+    color: var(--primary-color); /* Navy agar kontras dengan Pink */
+    font-weight: 800;
+}
+
+.navbar a {
+    color: var(--primary-color); /* Teks navigasi Navy */
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: var(--card-bg); /* Teks jadi putih saat di hover */
+}
+
+/* --- Perubahan Heading Halaman Jelajahi --- */
+.section-header {
+    color: var(--secondary-color); /* Judul Utama Berwarna Pink */
+    border-bottom: 3px solid var(--primary-color); /* Garis bawah Navy */
+    padding-bottom: 10px;
+    font-weight: 700;
+}
+
+/* --- Perubahan Search Bar dan Tombol Cari --- */
+.search-bar button {
+    background-color: var(--primary-color); /* Navy */
+    color: var(--secondary-color); /* Teks tombol Pink */
+    border: 2px solid var(--primary-color);
+    transition: background-color 0.3s;
+}
+
+.search-bar button:hover {
+    background-color: var(--secondary-color); /* Tombol jadi Pink saat hover */
+    color: var(--primary-color); /* Teks tombol jadi Navy saat hover */
+}
+
+/* --- Perubahan Tombol Like (Hati) --- */
+/* Pastikan kode ini sudah ada, jika belum, tambahkan lagi */
+.like-button.liked {
+    color: var(--secondary-color); /* Hati Merah/Pink Penuh */
+    text-shadow: 0 0 5px rgba(233, 157, 171, 0.5);
+}
+
+.detail-link {
+    color: var(--accent-dark); /* Link Detail berwarna Pink lebih gelap */
+    transition: color 0.2s;
+}
+
+.detail-link:hover {
+    color: var(--primary-color); /* Link Detail jadi Navy saat hover */
+}
+/* Styling untuk menampilkan Rating di Card */
+.rating {
+    font-size: 1.1em;
+    color: #ffc107; /* Warna kuning emas untuk bintang */
+    margin-top: 5px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+/* CSS untuk menyembunyikan rating secara default */
+.rating.hidden-rating {
+    display: none;
+    opacity: 0; 
+    transition: opacity 0.3s;
+}
+
+/* CSS untuk menampilkan rating saat kelas 'show' ditambahkan oleh JS */
+.rating.show {
+    display: block; 
+    opacity: 1;
+}
+/* --- CSS KHUSUS HALAMAN PROFIL KOTA SOLO --- */
+
+.profile-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #ffffff; /* Ganti jika main-content Anda sudah putih */
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.solo-header {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #ff8c5a; /* Warna oranye dari navbar */
+    font-size: 2.5em;
+    border-bottom: 3px solid #f0f0f0;
+    padding-bottom: 10px;
+}
+
+.info-card {
+    background-color: #fff9f6; /* Warna sangat pucat */
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border-left: 5px solid #ff8c5a;
+}
+
+.info-card h3 {
+    color: #333;
+    margin-top: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.grid-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.quote-box {
+    text-align: center;
+    font-style: italic;
+    margin-top: 40px;
+    padding: 15px;
+    background-color: #ff8c5a;
+    color: white;
+    border-radius: 8px;
+    font-size: 1.1em;
+}

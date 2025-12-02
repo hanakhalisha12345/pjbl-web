@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solo: Petualangan & Ngemil Lucu</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Explor Solo 🤩</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Profil</a></li>
+                <li><a href="jelajahi.html">Destinasi</a></li>
+                <li><a href="favorit.html">Favorit</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+                <li><a href="login.html" id="loginNav">Login </a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content-2">
+        <h2 class="section-header">🔍 Ayo Cari Harta Karun Solo! 🏰</h2>
+
+        <div class="search-bar">
+            <input type="text" id="searchInput" placeholder="Cari Vastenburgh, Batik, Zoo, Klewer...">
+            <button onclick="searchWisata()">Cari Lucu!</button>
+        </div>
+
+        <div class="destination-grid" id="destinationGrid">
+            
+            <div class="card" data-name="Banteng Vastenburgh">
+                <img class="card-image" src="banteng vastenburg.jpeg" alt="Foto Banteng Vastenburgh" id="vastenburgh-img">
+                <div class="card-info">
+                    <h4>Banteng Vastenburgh</h4>
+                    <p>Benteng bersejarah Belanda di jantung kota. Foto-foto estetik!</p>
+                    <div class="rating hidden-rating">⭐⭐⭐⭐</div> 
+                    <span class="like-button" onclick="toggleLike(this)">🤍</span>
+                    <p class="detail-link" onclick="showDetail('Banteng Vastenburgh')">Lihat Detail (Lokasi & Rating) >> </p>
+                </div>
+            </div>
+
+            <div class="card" data-name="Curug Solo Zoo">
+                <img class="card-image" src="curug solo zoo.jpeg" alt="Foto Curug Solo Zoo" id="solozoo-img">
+                <div class="card-info">
+                    <h4>Curug Solo Zoo</h4>
+                    <p>Destinasi baru dengan koleksi satwa dan air terjun buatan.</p>
+                    <div class="rating hidden-rating">⭐⭐⭐</div> 
+                    <span class="like-button" onclick="toggleLike(this)">🤍</span>
+                    <p class="detail-link" onclick="showDetail('Curug Solo Zoo')">Lihat Detail (Lokasi & Rating) >> </p>
+                </div>
+            </div>
+            
+            <div class="card" data-name="Kampung Batik Laweyan">
+                <img class="card-image" src="kampung batik.jpeg" alt="Foto Kampung Batik Laweyan" id="batik-img">
+                <div class="card-info">
+                    <h4>Kampung Batik Laweyan</h4>
+                    <p>Surganya kain cantik, lihat proses membatik secara langsung!</p>
+                    <div class="rating hidden-rating">⭐⭐⭐⭐⭐</div> 
+                    <span class="like-button" onclick="toggleLike(this)">🤍</span>
+                    <p class="detail-link" onclick="showDetail('Kampung Batik Laweyan')">Lihat Detail (Lokasi & Rating) >> </p>
+                </div>
+            </div>
+
+            <div class="card" data-name="Keraton Kasunanan">
+                <img class="card-image" src="keraton.png" alt="Foto Keraton Kasunanan" id="keraton-img">
+                <div class="card-info">
+                    <h4>Keraton Kasunanan</h4>
+                    <p>Pusat budaya dan sejarah kerajaan Solo. Sangat megah.</p>
+                    <div class="rating hidden-rating">⭐⭐⭐⭐</div> 
+                    <span class="like-button" onclick="toggleLike(this)">🤍</span>
+                    <p class="detail-link" onclick="showDetail('Keraton Kasunanan')">Lihat Detail (Lokasi & Rating) >> </p>
+                </div>
+            </div>
+
+            <div class="card" data-name="Monumen Pers Nasional">
+                <img class="card-image" src="monumen pers nasional.jpeg" alt="Foto Monumen Pers Nasional" id="monumenpers-img">
+                <div class="card-info">
+                    <h4>Monumen Pers Nasional</h4>
+                    <p>Museum sejarah perkembangan pers di Indonesia.</p>
+                    <div class="rating hidden-rating">⭐⭐⭐⭐</div> 
+                    <span class="like-button" onclick="toggleLike(this)">🤍</span>
+                    <p class="detail-link" onclick="showDetail('Monumen Pers Nasional')">Lihat Detail (Lokasi & Rating) >> </p>
+                </div>
+            </div>
+
+            <div class="card" data-name="Museum Keris">
+                <img class="card-image" src="museun kris.jpeg" alt="Foto Museum Keris" id="museumkeris-img">
+                <div class="card-info">
+                    <h4>Museum Keris</h4>
+                    <p>Koleksi pusaka keris Jawa yang sakral dan bersejarah.</p>
+                    <div class="rating hidden-rating">⭐⭐⭐⭐</div> 
+                    <span class="like-button" onclick="toggleLike(this)">🤍</span>
+                    <p class="detail-link" onclick="showDetail('Museum Keris')">Lihat Detail (Lokasi & Rating) >> </p>
+                </div>
+            </div>
+
+            <div class="card" data-name="Pasar Klewer">
+                <img class="card-image" src="pasar klewer.jpeg" alt="Foto Pasar Klewer" id="pasar-img">
+                <div class="card-info">
+                    <h4>Pasar Klewer</h4>
+                    <p>Pusatnya kain dan barang murah meriah. Tawar Sampai Dapat!</p>
+                    <div class="rating hidden-rating">⭐⭐⭐⭐</div> 
+                    <span class="like-button" onclick="toggleLike(this)">🤍</span>
+                    <p class="detail-link" onclick="showDetail('Pasar Klewer')">Lihat Detail (Lokasi & Rating) >> </p>
+                </div>
+            </div>
+
+            <div class="card" data-name="Destinasi Rasa Madu">
+                <img class="card-image" src="Rasa-Madu-Heritage.webp" alt="Foto Destinasi Rasa Madu" id="rasamadu-img">
+                <div class="card-info">
+                    <h4>Destinasi Rasa Madu</h4>
+                    <p>Pusing? Butuh Healing! Lihat yang indah-indah.</p>
+                    <div class="rating hidden-rating">⭐⭐⭐⭐⭐</div> 
+                    <span class="like-button" onclick="toggleLike(this)">🤍</span>
+                    <p class="detail-link" onclick="showDetail('Destinasi Rasa Madu')">Lihat Detail (Lokasi & Rating) >> </p>
+                </div>
+            </div>
+
+            <div class="card" data-name="Taman Bale Kembang">
+                <img class="card-image" src="taman bale kembang.jpeg" alt="Foto Taman Bale Kembang" id="balekembang-img">
+                <div class="card-info">
+                    <h4>Taman Bale Kembang</h4>
+                    <p>Taman kota yang sejuk, cocok untuk bersantai dan olahraga.</p>
+                    <div class="rating hidden-rating">⭐⭐⭐⭐</div> 
+                    <span class="like-button" onclick="toggleLike(this)">🤍</span>
+                    <p class="detail-link" onclick="showDetail('Taman Bale Kembang')">Lihat Detail (Lokasi & Rating) >> </p>
+                </div>
+            </div>
+
+            <div class="card" data-name="Taman Sriwedari">
+                <img class="card-image" src="taman sriwedri.jpeg" alt="Foto Taman Sriwedari" id="sriwedari-img">
+                <div class="card-info">
+                    <h4>Taman Sriwedari</h4>
+                    <p>Komplek seni dan budaya, sering ada pertunjukan wayang orang.</p>
+                    <div class="rating hidden-rating">⭐⭐⭐</div> 
+                    <span class="like-button" onclick="toggleLike(this)">🤍</span>
+                    <p class="detail-link" onclick="showDetail('Taman Sriwedari')">Lihat Detail (Lokasi & Rating) >> </p>
+                </div>
+            </div>
+            
+        </div>
+        
+    </main>
+    
+    <footer class="footer-contact">
+        <div class="copyright">
+            <p>👋 2025 Explore Solo | Dibangun dengan Cinta dan Semangat Ngemil! 🍩</p>
+        </div>
+    </footer>
+
+    <script>
+        
+        // --- DATABASE INFORMASI LENGKAP (RATING, LOKASI, INFO) ---
+        const destinationsData = {
+            "banteng vastenburgh": {
+                info: "🏰 Benteng peninggalan Belanda abad ke-18 yang kini menjadi ruang publik, spot foto populer, dan lokasi berbagai event kreatif di Solo.",
+                lokasi: "Jalan Mayor Sunaryo, Kedung Lumbu, Pasar Kliwon, Surakarta",
+                rating: "⭐⭐⭐⭐ (4.2/5.0)",
+            },
+            "curug solo zoo": {
+                info: "🦁 Kebun binatang dan wisata air terjun buatan yang cocok untuk keluarga. Salah satu destinasi baru di Solo.",
+                lokasi: "Jl. Ir Sutami No. 101, Jebres, Surakarta (Area Taman Satwa Taru Jurug)",
+                rating: "⭐⭐⭐ (3.9/5.0)",
+            },
+            "kampung batik laweyan": {
+                info: "🎨 Sentra industri dan perdagangan batik tertua di Solo. Anda bisa melihat proses pembuatan batik dan berbelanja kain cantik.",
+                lokasi: "Jalan Dr. Rajiman No.521, Laweyan, Surakarta",
+                rating: "⭐⭐⭐⭐⭐ (4.5/5.0)",
+            },
+            "keraton kasunanan": {
+                info: "👑 Istana resmi Kasunanan Surakarta Hadiningrat, pusat spiritual dan kebudayaan Jawa. Menawarkan arsitektur megah dan koleksi museum.",
+                lokasi: "Jl. Sidikoro, Baluwarti, Pasar Kliwon, Surakarta",
+                rating: "⭐⭐⭐⭐ (4.1/5.0)",
+            },
+            "monumen pers nasional": {
+                info: "📰 Museum yang menyimpan sejarah perkembangan pers nasional Indonesia, dari mesin cetak kuno hingga arsip langka.",
+                lokasi: "Jl. Gajahmada No.106, Ketelan, Banjarsari, Surakarta",
+                rating: "⭐⭐⭐⭐ (4.3/5.0)",
+            },
+            "museum keris": {
+                info: "🗡️ Museum yang didedikasikan untuk pusaka keris Jawa. Anda bisa belajar tentang filosofi dan sejarah senjata tradisional ini.",
+                lokasi: "Jl. Bhayangkara No.2, Sriwedari, Laweyan, Surakarta",
+                rating: "⭐⭐⭐⭐ (4.0/5.0)",
+            },
+            "pasar klewer": {
+                info: "🛍️ Pasar tekstil tradisional terbesar di Solo. Tempat terbaik untuk mencari batik murah, bahan pakaian, dan oleh-oleh.",
+                lokasi: "Jl. Dr. Rajiman No.129, Kauman, Pasar Kliwon, Surakarta",
+                rating: "⭐⭐⭐⭐ (4.2/5.0)",
+            },
+            "destinasi rasa madu": {
+                info: "🍯 Destinasi yang membuat hati adem dan pikiran tenang. Sering dikaitkan dengan tempat healing (bisa Keraton/Taman).",
+                lokasi: "Solo Raya (Lokasi menyesuaikan suasana hati)",
+                rating: "⭐⭐⭐⭐⭐ (5.0/5.0)",
+            },
+            "taman bale kembang": {
+                info: "🌳 Taman kota yang hijau dan sejuk, sering digunakan untuk kegiatan olahraga, rekreasi keluarga, dan tempat jajanan malam.",
+                lokasi: "Jl. Balekambang No.1, Manahan, Banjarsari, Surakarta",
+                rating: "⭐⭐⭐⭐ (4.4/5.0)",
+            },
+            "taman sriwedari": {
+                info: "🎭 Komplek seni dan budaya, dikenal dengan Gedung Wayang Orang Sriwedari dan sering menjadi pusat kegiatan hiburan rakyat.",
+                lokasi: "Jl. Slamet Riyadi No.275, Sriwedari, Laweyan, Surakarta",
+                rating: "⭐⭐⭐ (3.8/5.0)",
+            }
+        };
+
+
+        // --- FUNGSI DETAIL BARU: Menampilkan Informasi Lengkap ---
+        function showDetail(destinasiTitle) {
+            const key = destinasiTitle.toLowerCase(); 
+            const data = destinationsData[key];
+
+            if (data) {
+                const detailMessage = `
+========================================
+✨ ${destinasiTitle.toUpperCase()} ✨
+========================================
+
+⭐️ Rating Kami: ${data.rating}
+
+📍 Lokasi: ${data.lokasi}
+
+📝 Informasi: 
+${data.info}
+
+========================================
+`;
+                
+                alert(detailMessage);
+
+            } else {
+                alert(`Maaf, detail untuk ${destinasiTitle} belum tersedia!`);
+            }
+        }
+        
+        // --- FUNGSI SEARCH: Filter Kartu & Tampilkan Rating ---
+        function searchWisata() {
+            const query = document.getElementById('searchInput').value.toLowerCase();
+            const cards = document.querySelectorAll('.destination-grid .card');
+            const allRatings = document.querySelectorAll('.rating');
+            let found = false;
+
+            // 1. SEMBUNYIKAN SEMUA RATING DULU
+            allRatings.forEach(rating => {
+                rating.classList.remove('show');
+            });
+
+            cards.forEach(card => {
+                const destinationName = card.getAttribute('data-name').toLowerCase();
+                const cardRating = card.querySelector('.rating'); // Ambil elemen rating di kartu ini
+                
+                // Cek apakah nama destinasi mengandung kata kunci ATAU query kosong (tampilkan semua)
+                if (destinationName.includes(query) || query.trim() === "") {
+                    card.style.display = 'block'; // Tampilkan kartu
+                    
+                    // 2. TAMPILKAN RATING HANYA JIKA ADA PENCARIAN (query tidak kosong)
+                    if (query.trim() !== "") {
+                        if (cardRating) {
+                            cardRating.classList.add('show');
+                        }
+                    }
+                    found = true;
+                } else {
+                    card.style.display = 'none'; // Sembunyikan kartu
+                }
+            });
+
+            if (!found && query.trim() !== "") {
+                alert(`Maaf, destinasi yang mengandung "${query}" tidak ditemukan. Coba kata kunci lain, atau tambahkan ke Solo, ya! 😂`);
+            } else if (query.toLowerCase().includes("jodoh")) {
+                alert(`Mencari: "${query}"... Solo memang indah, tapi jodoh itu urusan Tuhan. Semoga berhasil ya! ❤️`);
+            } else if (query.trim() === "") {
+                // Tampilkan pesan saat tombol 'Cari' diklik tanpa input
+                alert("Hei! Kamu harus kasih tau aku mau cari apa dong! Isi dulu kotaknya ya! 😂");
+            }
+        }
+        
+        // --- FUNGSI LIKE & LOGIN CHECK ---
+        function isUserLoggedIn() {
+            return sessionStorage.getItem('isLoggedIn') === 'true'; 
+        }
+
+        function toggleLike(element) {
+            if (!isUserLoggedIn()) {
+                alert("🔒 Ups! Untuk menyukai destinasi, kamu harus 'Login Serius' dulu ya!");
+                return;
+            }
+
+            if (element.classList.contains('liked')) {
+                element.classList.remove('liked');
+                element.innerText = '🤍';
+                alert('😭 Destinasi dihapus dari favorit.');
+            } else {
+                element.classList.add('liked');
+                element.innerText = '❤️';
+                alert('❤️ Yeay! Destinasi ditambahkan ke favorit!');
+            }
+        }
+        
+        // --- FUNGSI UPDATE NAVBAR ---
+        function updateNavbar() {
+            const loggedInUser = sessionStorage.getItem('loggedInUser');
+            const loginLink = document.getElementById('loginNav');
+
+            if (loggedInUser && loginLink) {
+                loginLink.textContent = `Halo, ${loggedInUser}! 👋`;
+                loginLink.href = '#logout'; 
+                
+                loginLink.addEventListener('click', (event) => {
+                    if (loginLink.href.includes('#logout')) {
+                        event.preventDefault(); 
+                        sessionStorage.removeItem('loggedInUser');
+                        sessionStorage.removeItem('isLoggedIn');
+                        alert('Anda telah logout. Sampai jumpa lagi! 😊');
+                        window.location.reload(); 
+                    }
+                });
+            }
+        }
+        document.addEventListener('DOMContentLoaded', updateNavbar);
+    </script>
+</body>
+</html>
